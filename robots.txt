@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://junha8070.github.io/sitemap.xml
